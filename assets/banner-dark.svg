@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Manish S P, full-stack developer">
+<defs><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<clipPath id="r"><rect width="1280" height="420" rx="32"/></clipPath>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#f5f5f7" stroke-opacity=".06"/></pattern>
+<radialGradient id="fade"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="m"><rect width="1280" height="420" fill="url(#fade)"/></mask></defs>
+<style>.a{animation:a 19s ease-in-out infinite alternate}@keyframes a{to{transform:translate(90px,40px) scale(1.15)}}.b{animation:b 23s ease-in-out infinite alternate}@keyframes b{to{transform:translate(-110px,-50px) scale(1.15)}}.c{animation:c 17s ease-in-out infinite alternate}@keyframes c{to{transform:translate(-60px,70px) scale(1.15)}}.d{animation:d 26s ease-in-out infinite alternate}@keyframes d{to{transform:translate(80px,-60px) scale(1.15)}}.dot{animation:p 2s ease-out infinite}@keyframes p{0%{r:6;opacity:.7}100%{r:16;opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#r)"><rect width="1280" height="420" fill="#000"/>
+<g filter="url(#blur)" opacity="0.42"><circle class="a" cx="250" cy="150" r="210" fill="#2b59ff"/><circle class="b" cx="820" cy="300" r="190" fill="#30d158"/><circle class="c" cx="1010" cy="90" r="170" fill="#ffb000"/><circle class="d" cx="520" cy="330" r="200" fill="#ff4f8b"/></g>
+<rect width="1280" height="420" fill="url(#grid)" mask="url(#m)"/>
+<text x="640" y="232" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="148" font-weight="800" letter-spacing="-6" fill="#f5f5f7">Manish S P</text>
+<text x="640" y="292" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="500" fill="#f5f5f7">Full-stack developer, leaning backend</text>
+<g transform="translate(640 350)"><rect x="-196" y="-22" width="392" height="44" rx="22" fill="#1c1c1e" fill-opacity=".85" stroke="#f5f5f7" stroke-opacity=".12"/>
+<circle class="dot" cx="-170" cy="0" r="6" fill="#30d158"/><circle cx="-170" cy="0" r="6" fill="#30d158"/>
+<text x="-152" y="7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#f5f5f7">Open to work in Bengaluru, from 2027</text></g>
+</g></svg>
